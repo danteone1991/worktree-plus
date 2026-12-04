@@ -42,6 +42,12 @@ classifiers = [
 [project.scripts]
 wktree = "worktree_plus.wktree:main"
 
+[project.urls]
+Homepage = "https://github.com/danteone1991/worktree-plus"
+Repository = "https://github.com/danteone1991/worktree-plus"
+Issues = "https://github.com/danteone1991/worktree-plus/issues"
+Changelog = "https://github.com/danteone1991/worktree-plus/blob/main/CHANGELOG.md"
+
 [project.optional-dependencies]
 dev = ["build>=1.0", "twine>=5"]
 

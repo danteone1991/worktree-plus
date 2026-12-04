@@ -1,0 +1,61 @@
+name: Bug report
+description: Something in worktree-plus (wktree) is broken, misleading, or the docs do not match reality.
+title: "[bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Before pasting any output, remove tokens, API keys,
+        secrets and private paths. Security problems must not be filed here —
+        follow SECURITY.md and report them privately.
+  - type: input
+    id: wktree-version
+    attributes:
+      label: wktree --version
+      description: Paste the exact output.
+      placeholder: wktree 0.1.0 (create/remove/list/plus/minus/install)
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Platform / OS
+      description: Output of `uname -a` (plus/minus require Linux and /proc).
+    validations:
+      required: true
+  - type: input
+    id: python-version
+    attributes:
+      label: Python version
+      description: Output of `python3 -V`.
+    validations:
+      required: true
+  - type: input
+    id: dsh-version
+    attributes:
+      label: DSH version
+      description: Output of `dsh --version` (leave empty if plus/minus is not involved).
+    validations:
+      required: false
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: The shortest command sequence that shows the problem, with secrets and private paths removed.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: Include the exact exit code and stderr (or the JSON fields, for plus/minus).
+    validations:
+      required: true

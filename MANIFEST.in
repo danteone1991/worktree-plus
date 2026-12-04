@@ -1,0 +1,5 @@
+include LICENSE README.md CHANGELOG.md CONTRIBUTING.md SECURITY.md
+include docs/wktree.md
+recursive-include src/worktree_plus/templates *
+recursive-include tests *.py
+global-exclude __pycache__ *.py[cod]

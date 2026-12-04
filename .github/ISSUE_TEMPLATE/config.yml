@@ -1,0 +1,5 @@
+# Keep the tracker focused: bug reports go through the issue form.
+# Security reports: see SECURITY.md. Once the repository is public and GitHub
+# Security Advisories are enabled, add a "Report a vulnerability" link in the
+# repository Settings (Settings -> Security -> Advisories) instead of here.
+blank_issues_enabled: false

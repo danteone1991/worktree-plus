@@ -1,5 +1,7 @@
 # worktree-plus
 
+[![PyPI](https://img.shields.io/pypi/v/worktree-plus.svg)](https://pypi.org/project/worktree-plus/)
+
 Python CLI (`wktree`). Not the Node.js package worktree-plus (`wtp`) and not the DSH Web plugin @xzhi/dsh-simple-worktree-plus.
 
 Give a git worktree its own isolation envelope — and read the evidence back from `/proc`.

@@ -39,7 +39,7 @@
 
 ## 2 装
 
-从 PyPI（**发布后可用**；当前先用下面的本地 wheel）：
+从 PyPI（已发布 `0.1.0`）：
 
 ```bash
 pipx install worktree-plus     # 推荐：CLI 装进独立环境
